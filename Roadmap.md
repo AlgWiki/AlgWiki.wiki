@@ -23,6 +23,7 @@ Once the site is usable (is hosted and has working signup/login and challenges) 
 - Comments
 - Solution viewer
 - Solution voting system
+- Resizable and draggable panes
 
 ### Database
 
