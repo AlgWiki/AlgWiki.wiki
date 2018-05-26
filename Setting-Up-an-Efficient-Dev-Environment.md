@@ -26,4 +26,4 @@ This page is designed for people who want to work on EdgeCase with an optimal wo
   * VS Code users can also use the _"Dev Server"_ command from the _debug_ tab to start it with the debugger enabled
   * If everything works you should see a link in your terminal!
 
-Congratulations! You are now ready to start hacking at the code. If you want a quick introduction to the technologies used in EdgeCase, check out the [Technologies](Technologies) page.
+Congratulations! You are now ready to start hacking at the code. If you want a quick introduction to the technologies used in EdgeCase, check out the [Introduction to Technologies](Introduction-to-Technologies) page.
