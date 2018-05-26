@@ -5,8 +5,8 @@ Once the site is usable (is hosted and has working signup/login and challenges) 
 - Single-page app router
 - Home page
 - Challenges page (currently active, by category, search, create)
-- Wiki page (by category, search, by problem wizard?)
-- Tutorials page (recommended, by category, search)
+- Wiki page (by category, search, by problem wizard?, create)
+- Tutorials page (recommended, by category, search, create)
 - About page
 - Privacy policy? Terms of use? (also what do I need to do for GDPR? 🤔)
 
