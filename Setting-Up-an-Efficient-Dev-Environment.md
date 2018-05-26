@@ -1,3 +1,7 @@
+This page is designed for people who are new to JS development or unfamiliar with the technologies used in EdgeCase. It will give a high-level overview of the tools and technologies used and get you ready to start hacking at the code!
+
+It looks like a lot to get started, but investing a little time to install these tools and learn vaguely what the different technologies do will make things _a lot_ easier to make changes.
+
 * Install [VS Code](https://code.visualstudio.com/)
   * This is a fairly new free and open-source IDE made by Microsoft
   * It is a solid choice for programming in general but is definitely the best for writing [TypeScript](https://www.typescriptlang.org/) (the language EC is written in)
@@ -23,3 +27,5 @@
 * Launch the EC web server locally by running `yarn dev`
   * VS Code users can also use the _"Dev Server"_ command from the _debug_ tab to start it with the debugger enabled
   * If everything works you should see a link in your terminal!
+
+If you want a quick introduction to the technologies used in EdgeCase, check out the [Technologies](Technologies) page.
