@@ -1,4 +1,4 @@
-This page is designed for people who want to work on EdgeCase with an optimal workflow or are new to the technologies used in it. It may look like a lot to get started, but investing a little time to install these tools and learn vaguely what the different technologies do will make things _a lot_ easier to make changes.
+This page is designed for people who want to work on EdgeCase with an optimal workflow or are new to the technologies used in it. It may look like a lot to get started, but investing a little time to install these tools and learn vaguely what the different technologies do will make things _a lot_ easier to get started.
 
 * Install [VS Code](https://code.visualstudio.com/)
   * This is a fairly new free and open-source IDE made by Microsoft
