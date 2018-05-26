@@ -100,7 +100,7 @@ Once the site is usable (is hosted and has working signup/login and challenges) 
 
 ### Misc tech
 
-- React for UI
+- React for UI (using AtlasKit components where possible)
 - GraphQL for server communication/client state
 - Server-side rendering
 - Async modules
