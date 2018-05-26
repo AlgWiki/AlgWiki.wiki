@@ -85,7 +85,7 @@ Once the site is usable (is hosted and has working signup/login and challenges) 
 
 ### Dev admin
 
-- Docs to aid development (on the GitHub wiki)
+- Docs to aid development (on the repo's wiki)
 - CONTRIBUTING.md, etc.
 - Disable pushes to master, only use PRs, use issues, etc.
 
