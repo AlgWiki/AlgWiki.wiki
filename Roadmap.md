@@ -4,7 +4,7 @@ Once the site is usable (is hosted and has working signup/login and challenges) 
 
 - Single-page app router
 - Home page
-- Challenges page (currently active, by category, search)
+- Challenges page (currently active, by category, search, create)
 - Wiki page (by category, search, by problem wizard?)
 - Tutorials page (recommended, by category, search)
 - About page
