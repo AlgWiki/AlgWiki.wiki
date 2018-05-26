@@ -18,7 +18,7 @@ Once the site is usable (is hosted and has working signup/login and challenges) 
 - Test run performance profiles (React-Vis)
 - Code editor (Monaco/CodeMirror)
 - Explanation editor
-- Note editor
+- Notes editor
 - Solution list
 - Comments
 - Solution viewer
@@ -31,13 +31,14 @@ Once the site is usable (is hosted and has working signup/login and challenges) 
 
 ### Test runner
 
-- Quick runs using Docker images
-- Precise and deterministic performance profiles measured by Contest
+- Judge for test output correctness
+- Quick runs for code results using Docker images
+- Precise and deterministic performance profiles done on submission
 
-### Contest
+### Code performance profiler
 
-- Performance profiler used for the test runner
-- Separate repo
+- For ranking user's submissions (by execution time, memory usage, etc.)
+- Code will live in an external repo
 
 ### User Management
 
