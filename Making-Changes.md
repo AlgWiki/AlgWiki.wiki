@@ -1,6 +1,6 @@
 _If you know how to use Git, all you need to know is to make sure you ran the commit hooks before committing. If you are unfamiliar with Git, keep reading:_
 
-Before you start making any changes, first run `git pull && git checkout -b MY_BRANCH_NAME` to update the repository and create a new branch for your changes.
+Before you start making any changes, first run `git checkout master && git pull && git checkout -b MY_BRANCH_NAME` to update the repository and create a new branch for your changes.
 
 After completing a small piece of work, commit it to your branch like so:
 
