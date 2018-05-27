@@ -9,6 +9,8 @@ This page is designed for people who want to work on EdgeCase with an optimal wo
       * This is used to enforce correct code formatting and can also automatically format your code as you type
     * **vscode-styled-components**
       * This does CSS syntax highlighting and code completion for styled components
+    * **GraphQL for VSCode**
+      * Syntax highlighting and code completion for GraphQL queries
 * Install [nvm](https://github.com/creationix/nvm)
   * This is a version manager for [Node.js](https://nodejs.org/en/)
   * It will let you install the correct version of Node.js for this project
