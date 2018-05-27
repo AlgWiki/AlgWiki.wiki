@@ -28,7 +28,7 @@ Once the site is usable (is hosted and has working signup/login and challenges) 
 ### Database
 
 - DB chosen and implemented
-- Use something like Sequelize to make it DB agnostic and runnable in various environments
+- Use ORM (TypeORM? Loopback? Objection? Sequelize?)
 
 ### Test runner
 
