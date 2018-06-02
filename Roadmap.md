@@ -110,4 +110,4 @@ Once the site is usable (is hosted and has working signup/login and challenges) 
 
 - Tidy up code
 - 100% test coverage
-- Design review
+- Redesign
