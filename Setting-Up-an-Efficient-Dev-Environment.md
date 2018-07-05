@@ -20,7 +20,7 @@ This page is designed for people who want to work on Alg.Wiki with an optimal wo
   * Yarn is a package manager for Node.js
   * NPM is the default package manager but Yarn is faster and generally better
   * _Note for MacOS users: If you install Yarn using `brew`, make sure you add the `--without-node` option!_
-* Download the source code of the project: `git clone https://github.com/jakzo/edgecase.git`
+* Download the source code of the project: `git clone https://github.com/jakzo/alg-wiki.git`
   * Install [Git](https://git-scm.com/) first if it is not already installed
 * Install dependencies by running `yarn` in the root folder of the project
   * All the packages which AW uses to build and run will be installed inside the `node_modules` folder
