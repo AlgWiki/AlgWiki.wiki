@@ -1,4 +1,4 @@
-This is a basic introduction to the technologies used in EdgeCase and why they are used.
+This is a basic introduction to the technologies used in Alg.Wiki and why they are used.
 
 ### [TypeScript](https://www.typescriptlang.org/)
 
@@ -39,4 +39,4 @@ This is a basic introduction to the technologies used in EdgeCase and why they a
 * Client-server communication language
 * Commonly used by the client for querying information from the database on the server
 * Intelligently caches and optimises requests
-* The [_Apollo_ implementation](https://www.apollographql.com/) used in EdgeCase also allows storing state locally (all information about the current state which would normally be stored in a global variable is stored and queried using GraphQL)
+* The [_Apollo_ implementation](https://www.apollographql.com/) used in Alg.Wiki also allows storing state locally (all information about the current state which would normally be stored in a global variable is stored and queried using GraphQL)
