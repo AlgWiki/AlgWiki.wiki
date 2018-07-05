@@ -9,7 +9,7 @@ After completing a small piece of work, commit it to your branch like so:
 2. Run `git commit -m "MESSAGE"`
   * Remember to write your message in the _imperative_ mood (eg. `change background color`, not `changed background color` or `changing background color`)
   * It will run all the tests and code quality checks for the modified files
-  * These tests make sure your code will conform to the style and quality of the rest of the EC codebase and should prevent accidentally breaking things
+  * These tests make sure your code will conform to the style and quality of the rest of the AW codebase and should prevent accidentally breaking things
   * If you really need to bypass the commit hooks, you can run `git commit -n -m "MESSAGE"` but remember that the pipeline will also run the checks when you push your changes, possibly preventing you from merging it in a pull request
 3. If you've gotten to here and passed the previous tests then you can be pretty confident that your changes meet the repository's code standards. Congratulations!
 
